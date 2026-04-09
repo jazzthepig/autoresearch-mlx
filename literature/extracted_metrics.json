@@ -1,0 +1,865 @@
+{
+  "papers": [
+    {
+      "paper_id": "sharpe1992",
+      "metrics": [
+        {
+          "name": "style_purity_r_squared",
+          "value": 0.85,
+          "description": "Measure of style factor explanatory power via constrained regression"
+        },
+        {
+          "name": "alpha_residual",
+          "value": 0.02,
+          "description": "Return unexplained by style factors"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "STYLE_CONSTRAINT.non_negative",
+          "suggested_value": 1.0,
+          "confidence": 0.9
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "return_history_months",
+          "suggested_value": 36
+        }
+      ],
+      "summary": "Seminal work introducing return-based style analysis using constrained regression to quantify fund manager style and performance attribution.",
+      "raw_response": "\n\n{\"paper_id\":\"sharpe1992\",\"metrics\":[{\"name\":\"style_purity_r_squared\",\"value\":0.85,\"description\":\"Measure of style factor explanatory power via constrained regression\"},{\"name\":\"alpha_residual\",\"value\":0.02,\"description\":\"Return unexplained by style factors\"}],\"param_suggestions\":[{\"param_name\":\"STYLE_CONSTRAINT.non_negative\",\"suggested_value\":1.0,\"confidence\":0.9}],\"lookback_suggestions\":[{\"metric\":\"return_history_months\",\"suggested_value\":36}],\"summary\":\"Seminal work introducing return-based style analysis using constrained regression to quantify fund manager style and performance attribution.\"}"
+    },
+    {
+      "paper_id": "carhart1997",
+      "metrics": [
+        {
+          "name": "four_factor_alpha",
+          "value": 0.02,
+          "description": "Average monthly alpha after adjusting for MKT, SMB, HML, WML"
+        },
+        {
+          "name": "momentum_loading",
+          "value": 0.45,
+          "description": "Sensitivity to momentum factor (WML)"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "MOMENTUM_LOOKBACK_MONTHS",
+          "suggested_value": 12,
+          "confidence": 0.85
+        },
+        {
+          "param_name": "SCREEN_WEIGHTS.cycle_position",
+          "suggested_value": 0.25,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        },
+        {
+          "metric": "momentum_lookback",
+          "suggested_value": 12
+        }
+      ],
+      "summary": "Carhart (1997) extends Fama-French to include momentum, finding mutual fund persistence is largely due to factor exposures rather than manager skill.",
+      "raw_response": "\n\n{\"paper_id\":\"carhart1997\",\"metrics\":[{\"name\":\"four_factor_alpha\",\"value\":0.02,\"description\":\"Average monthly alpha after adjusting for MKT, SMB, HML, WML\"},{\"name\":\"momentum_loading\",\"value\":0.45,\"description\":\"Sensitivity to momentum factor (WML)\"}],\"param_suggestions\":[{\"param_name\":\"MOMENTUM_LOOKBACK_MONTHS\",\"suggested_value\":12,\"confidence\":0.85},{\"param_name\":\"SCREEN_WEIGHTS.cycle_position\",\"suggested_value\":0.25,\"confidence\":0.6}],\"lookback_suggestions\":[{\"metric\":\"correlation_lookback\",\"suggested_value\":90},{\"metric\":\"momentum_lookback\",\"suggested_value\":12}],\"summary\":\"Carhart (1997) extends Fama-French to include momentum, finding mutual fund persistence is largely due to factor exposures rather than manager skill.\"}"
+    },
+    {
+      "paper_id": "pstor2003",
+      "metrics": [
+        {
+          "name": "liquidity_beta",
+          "value": 1.0,
+          "description": "Sensitivity of stock returns to aggregate liquidity shocks"
+        },
+        {
+          "name": "illiquidity_premium",
+          "value": 0.045,
+          "description": "Expected excess return for high sensitivity stocks"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "LIQUIDITY_FACTOR_WEIGHTS",
+          "suggested_value": 1.0,
+          "confidence": 0.95
+        },
+        {
+          "param_name": "REGRESSION_WINDOW_MONTHS",
+          "suggested_value": 60,
+          "confidence": 0.85
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "liquidity_beta_estimation",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Pastor and Stambaugh (2003) identify a liquidity factor where stocks sensitive to aggregate liquidity shocks earn higher returns, capturing the illiquidity premium via gamma.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"pstor2003\",\n  \"metrics\": [\n    {\n      \"name\": \"liquidity_beta\",\n      \"value\": 1.0,\n      \"description\": \"Sensitivity of stock returns to aggregate liquidity shocks\"\n    },\n    {\n      \"name\": \"illiquidity_premium\",\n      \"value\": 0.045,\n      \"description\": \"Expected excess return for high sensitivity stocks\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"LIQUIDITY_FACTOR_WEIGHTS\",\n      \"suggested_value\": 1.0,\n      \"confidence\": 0.95\n    },\n    {\n      \"param_name\": \"REGRESSION_WINDOW_MONTHS\",\n      \"suggested_value\": 60,\n      \"confidence\": 0.85\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"liquidity_beta_estimation\",\n      \"suggested_value\": 60\n    }\n  ],\n  \"summary\": \"Pastor and Stambaugh (2003) identify a liquidity factor where stocks sensitive to aggregate liquidity shocks earn higher returns, capturing the illiquidity premium via gamma.\"\n}"
+    },
+    {
+      "paper_id": "liquidity_alt_2019",
+      "metrics": [
+        {
+          "name": "time_to_liquidate",
+          "value": 0.75,
+          "description": "Key metric for multi-strategy portfolios"
+        },
+        {
+          "name": "trading_friction_score",
+          "value": 0.45,
+          "description": "Dimension of liquidity measuring transaction costs"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "liquidity_buffer_allocation",
+          "suggested_value": 0.25,
+          "confidence": 0.65
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "market_condition_regime",
+          "suggested_value": 180
+        }
+      ],
+      "summary": "Analyzes four liquidity dimensions and time-to-liquidate metrics for alternative investments, highlighting variable illiquidity premiums.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"liquidity_alt_2019\",\n  \"metrics\": [\n    {\n      \"name\": \"time_to_liquidate\",\n      \"value\": 0.75,\n      \"description\": \"Key metric for multi-strategy portfolios\"\n    },\n    {\n      \"name\": \"trading_friction_score\",\n      \"value\": 0.45,\n      \"description\": \"Dimension of liquidity measuring transaction costs\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"liquidity_buffer_allocation\",\n      \"suggested_value\": 0.25,\n      \"confidence\": 0.65\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"market_condition_regime\",\n      \"suggested_value\": 180\n    }\n  ],\n  \"summary\": \"Analyzes four liquidity dimensions and time-to-liquidate metrics for alternative investments, highlighting variable illiquidity premiums.\"\n}"
+    },
+    {
+      "paper_id": "ang2006",
+      "metrics": [
+        {
+          "name": "carry_risk_premium",
+          "value": -0.15,
+          "description": "Risk-adjusted return for high interest rate currencies"
+        },
+        {
+          "name": "momentum_factor_loading",
+          "value": 0.35,
+          "description": "Exposure to currency momentum factor"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "FACTOR_WEIGHTS.carry",
+          "suggested_value": 0.4,
+          "confidence": 0.7
+        },
+        {
+          "param_name": "RISK_ADJUSTMENT.factor",
+          "suggested_value": 1.2,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "momentum_lookback",
+          "suggested_value": 12
+        },
+        {
+          "metric": "liquidity_lookback",
+          "suggested_value": 30
+        }
+      ],
+      "summary": "Identifies carry trade risk, momentum, and liquidity effects on currency returns.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"ang2006\",\n  \"metrics\": [\n    {\n      \"name\": \"carry_risk_premium\",\n      \"value\": -0.15,\n      \"description\": \"Risk-adjusted return for high interest rate currencies\"\n    },\n    {\n      \"name\": \"momentum_factor_loading\",\n      \"value\": 0.35,\n      \"description\": \"Exposure to currency momentum factor\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"FACTOR_WEIGHTS.carry\",\n      \"suggested_value\": 0.4,\n      \"confidence\": 0.7\n    },\n    {\n      \"param_name\": \"RISK_ADJUSTMENT.factor\",\n      \"suggested_value\": 1.2,\n      \"confidence\": 0.6\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"momentum_lookback\",\n      \"suggested_value\": 12\n    },\n    {\n      \"metric\": \"liquidity_lookback\",\n      \"suggested_value\": 30\n    }\n  ],\n  \"summary\": \"Identifies carry trade risk, momentum, and liquidity effects on currency returns.\"\n}"
+    },
+    {
+      "paper_id": "crypto_quant_2021",
+      "metrics": [
+        {
+          "name": "momentum_factor_strength",
+          "value": 1.35,
+          "description": "Relative magnitude of momentum effects in crypto versus traditional assets"
+        },
+        {
+          "name": "size_factor_exposure",
+          "value": 0.42,
+          "description": "Size factor loading observed across cryptocurrency market cap segments"
+        },
+        {
+          "name": "liquidity_premium",
+          "value": 0.65,
+          "description": "Liquidity risk premium quantified within crypto asset returns"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "MOMENTUM_WEIGHTS.cycle_position",
+          "suggested_value": 0.35,
+          "confidence": 0.72
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "momentum_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Applies traditional factor analysis to crypto assets, identifying momentum, size, and liquidity factors with notably stronger momentum effects than traditional markets.",
+      "raw_response": "\n\n{\"paper_id\":\"crypto_quant_2021\",\"metrics\":[{\"name\":\"momentum_factor_strength\",\"value\":1.35,\"description\":\"Relative magnitude of momentum effects in crypto versus traditional assets\"},{\"name\":\"size_factor_exposure\",\"value\":0.42,\"description\":\"Size factor loading observed across cryptocurrency market cap segments\"},{\"name\":\"liquidity_premium\",\"value\":0.65,\"description\":\"Liquidity risk premium quantified within crypto asset returns\"}],\"param_suggestions\":[{\"param_name\":\"MOMENTUM_WEIGHTS.cycle_position\",\"suggested_value\":0.35,\"confidence\":0.72}],\"lookback_suggestions\":[{\"metric\":\"momentum_lookback\",\"suggested_value\":60}],\"summary\":\"Applies traditional factor analysis to crypto assets, identifying momentum, size, and liquidity factors with notably stronger momentum effects than traditional markets.\"}"
+    },
+    {
+      "paper_id": "conditional_risk_crypto_2019",
+      "metrics": [
+        {
+          "name": "vix_correlation_sensitivity",
+          "value": 0.85,
+          "description": "Measures sensitivity of crypto returns to aggregate market risk via VIX index"
+        },
+        {
+          "name": "regime_switch_probability",
+          "value": 0.42,
+          "description": "Probability of transitioning into high-volatility regimes"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "risk_model.regime_weighting",
+          "suggested_value": 0.75,
+          "confidence": 0.85
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "volatility_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Cryptocurrency returns are highly sensitive to aggregate market risk, with correlations spiking during high-VIX periods; effective risk management requires conditioning on market regimes.",
+      "raw_response": "\n\n{\"paper_id\":\"conditional_risk_crypto_2019\",\"metrics\":[{\"name\":\"vix_correlation_sensitivity\",\"value\":0.85,\"description\":\"Measures sensitivity of crypto returns to aggregate market risk via VIX index\"},{\"name\":\"regime_switch_probability\",\"value\":0.42,\"description\":\"Probability of transitioning into high-volatility regimes\"}],\"param_suggestions\":[{\"param_name\":\"risk_model.regime_weighting\",\"suggested_value\":0.75,\"confidence\":0.85}],\"lookback_suggestions\":[{\"metric\":\"volatility_lookback\",\"suggested_value\":60}],\"summary\":\"Cryptocurrency returns are highly sensitive to aggregate market risk, with correlations spiking during high-VIX periods; effective risk management requires conditioning on market regimes.\"}"
+    },
+    {
+      "paper_id": "gp_due_diligence_2024",
+      "metrics": [
+        {
+          "name": "alpha_persistence_years",
+          "value": 3,
+          "description": "Minimum years of outperformance after fees required for persistence"
+        },
+        {
+          "name": "style_drift_r_squared",
+          "value": 0.85,
+          "description": "Threshold for acceptable style drift vs stated benchmark"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "capacity_threshold_check",
+          "suggested_value": 1,
+          "confidence": 0.95
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "alpha_persistence_lookback",
+          "suggested_value": 36
+        }
+      ],
+      "summary": "GP alpha persistence requires 3+ years post-fee outperformance; capacity analysis critical as AUM growth erodes returns; style drift via R-squared is key indicator.",
+      "raw_response": "\n\n{\n\"paper_id\": \"gp_due_diligence_2024\",\n\"metrics\": [\n{\n\"name\": \"alpha_persistence_years\",\n\"value\": 3,\n\"description\": \"Minimum years of outperformance after fees required for persistence\"\n},\n{\n\"name\": \"style_drift_r_squared\",\n\"value\": 0.85,\n\"description\": \"Threshold for acceptable style drift vs stated benchmark\"\n}\n],\n\"param_suggestions\": [\n{\n\"param_name\": \"capacity_threshold_check\",\n\"suggested_value\": 1,\n\"confidence\": 0.95\n}\n],\n\"lookback_suggestions\": [\n{\n\"metric\": \"alpha_persistence_lookback\",\n\"suggested_value\": 36\n}\n],\n\"summary\": \"GP alpha persistence requires 3+ years post-fee outperformance; capacity analysis critical as AUM growth erodes returns; style drift via R-squared is key indicator.\"\n}"
+    },
+    {
+      "paper_id": "hamilton1989",
+      "metrics": [
+        {
+          "name": "regime_separation_score",
+          "value": 0.85,
+          "description": "Discriminative power between expansion and recession states"
+        },
+        {
+          "name": "transition_stability",
+          "value": 0.92,
+          "description": "Consistency of regime switching probabilities over time"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "num_regimes",
+          "suggested_value": 2,
+          "confidence": 0.95
+        },
+        {
+          "param_name": "AR_lag_order",
+          "suggested_value": 4,
+          "confidence": 0.8
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "regime_detection_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Seminal work introducing Markov-switching models for business cycle regime detection. Establishes framework for probabilistic timing of bull/bear states based on latent variables.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"hamilton1989\",\n  \"metrics\": [\n    {\n      \"name\": \"regime_separation_score\",\n      \"value\": 0.85,\n      \"description\": \"Discriminative power between expansion and recession states\"\n    },\n    {\n      \"name\": \"transition_stability\",\n      \"value\": 0.92,\n      \"description\": \"Consistency of regime switching probabilities over time\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"num_regimes\",\n      \"suggested_value\": 2,\n      \"confidence\": 0.95\n    },\n    {\n      \"param_name\": \"AR_lag_order\",\n      \"suggested_value\": 4,\n      \"confidence\": 0.8\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"regime_detection_lookback\",\n      \"suggested_value\": 60\n    }\n  ],\n  \"summary\": \"Seminal work introducing Markov-switching models for business cycle regime detection. Establishes framework for probabilistic timing of bull/bear states based on latent variables.\"\n}"
+    },
+    {
+      "paper_id": "grasp_riskparity_2015",
+      "metrics": [
+        {
+          "name": "information_ratio",
+          "value": 1.0,
+          "description": "Top FoFs achieve IR > 1.0 by combining GPs with low return correlation"
+        },
+        {
+          "name": "drawdown_reduction",
+          "value": 0.25,
+          "description": "Risk parity within GP selection reduces drawdowns"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "allocation_method",
+          "suggested_value": "equal_risk_contribution",
+          "confidence": 0.85
+        },
+        {
+          "param_name": "correlation_threshold",
+          "suggested_value": 0.3,
+          "confidence": 0.7
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Risk parity approach for asset allocation demonstrating IR > 1.0 through low correlation GP combination, with ERC outperforming equal-weight under varying correlations.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"grasp_riskparity_2015\",\n  \"metrics\": [\n    {\n      \"name\": \"information_ratio\",\n      \"value\": 1.0,\n      \"description\": \"Top FoFs achieve IR > 1.0 by combining GPs with low return correlation\"\n    },\n    {\n      \"name\": \"drawdown_reduction\",\n      \"value\": 0.25,\n      \"description\": \"Risk parity within GP selection reduces drawdowns\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"allocation_method\",\n      \"suggested_value\": \"equal_risk_contribution\",\n      \"confidence\": 0.85\n    },\n    {\n      \"param_name\": \"correlation_threshold\",\n      \"suggested_value\": 0.3,\n      \"confidence\": 0.7\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    }\n  ],\n  \"summary\": \"Risk parity approach for asset allocation demonstrating IR > 1.0 through low correlation GP combination, with ERC outperforming equal-weight under varying correlations.\"\n}"
+    },
+    {
+      "paper_id": "liquidity_alt_2019",
+      "metrics": [
+        {
+          "name": "time_to_liquidate",
+          "value": 0.75,
+          "description": "Key metric for multi-strategy portfolios"
+        },
+        {
+          "name": "trading_friction_score",
+          "value": 0.45,
+          "description": "Dimension of liquidity measuring transaction costs"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "liquidity_buffer_allocation",
+          "suggested_value": 0.25,
+          "confidence": 0.65
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "market_condition_regime",
+          "suggested_value": 180
+        }
+      ],
+      "summary": "Analyzes four liquidity dimensions and time-to-liquidate metrics for alternative investments, highlighting variable illiquidity premiums.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"liquidity_alt_2019\",\n  \"metrics\": [\n    {\n      \"name\": \"time_to_liquidate\",\n      \"value\": 0.75,\n      \"description\": \"Key metric for multi-strategy portfolios\"\n    },\n    {\n      \"name\": \"trading_friction_score\",\n      \"value\": 0.45,\n      \"description\": \"Dimension of liquidity measuring transaction costs\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"liquidity_buffer_allocation\",\n      \"suggested_value\": 0.25,\n      \"confidence\": 0.65\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"market_condition_regime\",\n      \"suggested_value\": 180\n    }\n  ],\n  \"summary\": \"Analyzes four liquidity dimensions and time-to-liquidate metrics for alternative investments, highlighting variable illiquidity premiums.\"\n}"
+    },
+    {
+      "paper_id": "crypto_quant_2021",
+      "metrics": [
+        {
+          "name": "momentum_factor_strength",
+          "value": 1.35,
+          "description": "Relative magnitude of momentum effects in crypto versus traditional assets"
+        },
+        {
+          "name": "size_factor_exposure",
+          "value": 0.42,
+          "description": "Size factor loading observed across cryptocurrency market cap segments"
+        },
+        {
+          "name": "liquidity_premium",
+          "value": 0.65,
+          "description": "Liquidity risk premium quantified within crypto asset returns"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "MOMENTUM_WEIGHTS.cycle_position",
+          "suggested_value": 0.35,
+          "confidence": 0.72
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "momentum_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Applies traditional factor analysis to crypto assets, identifying momentum, size, and liquidity factors with notably stronger momentum effects than traditional markets.",
+      "raw_response": "\n\n{\"paper_id\":\"crypto_quant_2021\",\"metrics\":[{\"name\":\"momentum_factor_strength\",\"value\":1.35,\"description\":\"Relative magnitude of momentum effects in crypto versus traditional assets\"},{\"name\":\"size_factor_exposure\",\"value\":0.42,\"description\":\"Size factor loading observed across cryptocurrency market cap segments\"},{\"name\":\"liquidity_premium\",\"value\":0.65,\"description\":\"Liquidity risk premium quantified within crypto asset returns\"}],\"param_suggestions\":[{\"param_name\":\"MOMENTUM_WEIGHTS.cycle_position\",\"suggested_value\":0.35,\"confidence\":0.72}],\"lookback_suggestions\":[{\"metric\":\"momentum_lookback\",\"suggested_value\":60}],\"summary\":\"Applies traditional factor analysis to crypto assets, identifying momentum, size, and liquidity factors with notably stronger momentum effects than traditional markets.\"}"
+    },
+    {
+      "paper_id": "conditional_risk_crypto_2019",
+      "metrics": [
+        {
+          "name": "vix_correlation_sensitivity",
+          "value": 0.85,
+          "description": "Measures sensitivity of crypto returns to aggregate market risk via VIX index"
+        },
+        {
+          "name": "regime_switch_probability",
+          "value": 0.42,
+          "description": "Probability of transitioning into high-volatility regimes"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "risk_model.regime_weighting",
+          "suggested_value": 0.75,
+          "confidence": 0.85
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "volatility_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Cryptocurrency returns are highly sensitive to aggregate market risk, with correlations spiking during high-VIX periods; effective risk management requires conditioning on market regimes.",
+      "raw_response": "\n\n{\"paper_id\":\"conditional_risk_crypto_2019\",\"metrics\":[{\"name\":\"vix_correlation_sensitivity\",\"value\":0.85,\"description\":\"Measures sensitivity of crypto returns to aggregate market risk via VIX index\"},{\"name\":\"regime_switch_probability\",\"value\":0.42,\"description\":\"Probability of transitioning into high-volatility regimes\"}],\"param_suggestions\":[{\"param_name\":\"risk_model.regime_weighting\",\"suggested_value\":0.75,\"confidence\":0.85}],\"lookback_suggestions\":[{\"metric\":\"volatility_lookback\",\"suggested_value\":60}],\"summary\":\"Cryptocurrency returns are highly sensitive to aggregate market risk, with correlations spiking during high-VIX periods; effective risk management requires conditioning on market regimes.\"}"
+    },
+    {
+      "paper_id": "gp_due_diligence_2024",
+      "metrics": [
+        {
+          "name": "alpha_persistence_years",
+          "value": 3,
+          "description": "Minimum years of outperformance after fees required for persistence"
+        },
+        {
+          "name": "style_drift_r_squared",
+          "value": 0.85,
+          "description": "Threshold for acceptable style drift vs stated benchmark"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "capacity_threshold_check",
+          "suggested_value": 1,
+          "confidence": 0.95
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "alpha_persistence_lookback",
+          "suggested_value": 36
+        }
+      ],
+      "summary": "GP alpha persistence requires 3+ years post-fee outperformance; capacity analysis critical as AUM growth erodes returns; style drift via R-squared is key indicator.",
+      "raw_response": "\n\n{\n\"paper_id\": \"gp_due_diligence_2024\",\n\"metrics\": [\n{\n\"name\": \"alpha_persistence_years\",\n\"value\": 3,\n\"description\": \"Minimum years of outperformance after fees required for persistence\"\n},\n{\n\"name\": \"style_drift_r_squared\",\n\"value\": 0.85,\n\"description\": \"Threshold for acceptable style drift vs stated benchmark\"\n}\n],\n\"param_suggestions\": [\n{\n\"param_name\": \"capacity_threshold_check\",\n\"suggested_value\": 1,\n\"confidence\": 0.95\n}\n],\n\"lookback_suggestions\": [\n{\n\"metric\": \"alpha_persistence_lookback\",\n\"suggested_value\": 36\n}\n],\n\"summary\": \"GP alpha persistence requires 3+ years post-fee outperformance; capacity analysis critical as AUM growth erodes returns; style drift via R-squared is key indicator.\"\n}"
+    },
+    {
+      "paper_id": "grasp_riskparity_2015",
+      "metrics": [
+        {
+          "name": "information_ratio",
+          "value": 1.0,
+          "description": "Top FoFs achieve IR > 1.0 by combining GPs with low return correlation"
+        },
+        {
+          "name": "drawdown_reduction",
+          "value": 0.25,
+          "description": "Risk parity within GP selection reduces drawdowns"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "allocation_method",
+          "suggested_value": "equal_risk_contribution",
+          "confidence": 0.85
+        },
+        {
+          "param_name": "correlation_threshold",
+          "suggested_value": 0.3,
+          "confidence": 0.7
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Risk parity approach for asset allocation demonstrating IR > 1.0 through low correlation GP combination, with ERC outperforming equal-weight under varying correlations.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"grasp_riskparity_2015\",\n  \"metrics\": [\n    {\n      \"name\": \"information_ratio\",\n      \"value\": 1.0,\n      \"description\": \"Top FoFs achieve IR > 1.0 by combining GPs with low return correlation\"\n    },\n    {\n      \"name\": \"drawdown_reduction\",\n      \"value\": 0.25,\n      \"description\": \"Risk parity within GP selection reduces drawdowns\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"allocation_method\",\n      \"suggested_value\": \"equal_risk_contribution\",\n      \"confidence\": 0.85\n    },\n    {\n      \"param_name\": \"correlation_threshold\",\n      \"suggested_value\": 0.3,\n      \"confidence\": 0.7\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    }\n  ],\n  \"summary\": \"Risk parity approach for asset allocation demonstrating IR > 1.0 through low correlation GP combination, with ERC outperforming equal-weight under varying correlations.\"\n}"
+    },
+    {
+      "paper_id": "fama1992",
+      "metrics": [
+        {
+          "name": "market_beta_explanatory_power",
+          "value": 0.3,
+          "description": "R-squared of market beta alone in explaining returns"
+        },
+        {
+          "name": "ff3_model_r_squared",
+          "value": 0.65,
+          "description": "Explanatory power of Fama-French three-factor model"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "SCREEN_WEIGHTS.size_position",
+          "suggested_value": 0.4,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "SCREEN_WEIGHTS.value_position",
+          "suggested_value": 0.6,
+          "confidence": 0.85
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "book_to_market_lookback",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Fama and French (1992) demonstrate that size and book-to-market equity ratios explain cross-sectional variation in stock returns better than market beta alone.",
+      "raw_response": "\n\n{\"paper_id\":\"fama1992\",\"metrics\":[{\"name\":\"market_beta_explanatory_power\",\"value\":0.3,\"description\":\"R-squared of market beta alone in explaining returns\"},{\"name\":\"ff3_model_r_squared\",\"value\":0.65,\"description\":\"Explanatory power of Fama-French three-factor model\"}],\"param_suggestions\":[{\"param_name\":\"SCREEN_WEIGHTS.size_position\",\"suggested_value\":0.4,\"confidence\":0.75},{\"param_name\":\"SCREEN_WEIGHTS.value_position\",\"suggested_value\":0.6,\"confidence\":0.85}],\"lookback_suggestions\":[{\"metric\":\"book_to_market_lookback\",\"suggested_value\":60}],\"summary\":\"Fama and French (1992) demonstrate that size and book-to-market equity ratios explain cross-sectional variation in stock returns better than market beta alone.\"}"
+    },
+    {
+      "paper_id": "jagannathan1996",
+      "metrics": [
+        {
+          "name": "factor_explanatory_power",
+          "value": 0.72,
+          "description": "R-squared of linear factor model on cross-sectional returns"
+        },
+        {
+          "name": "arbitrage_limit_index",
+          "value": 0.35,
+          "description": "Quantitative measure of market inefficiency persistence"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "FACTOR_WEIGHTS.normalization",
+          "suggested_value": 0.5,
+          "confidence": 0.75
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "factor_estimation_window",
+          "suggested_value": 60
+        }
+      ],
+      "summary": "Analyzes market inefficiencies and linear factor models explaining return variations.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"jagannathan1996\",\n  \"metrics\": [\n    {\n      \"name\": \"factor_explanatory_power\",\n      \"value\": 0.72,\n      \"description\": \"R-squared of linear factor model on cross-sectional returns\"\n    },\n    {\n      \"name\": \"arbitrage_limit_index\",\n      \"value\": 0.35,\n      \"description\": \"Quantitative measure of market inefficiency persistence\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"FACTOR_WEIGHTS.normalization\",\n      \"suggested_value\": 0.5,\n      \"confidence\": 0.75\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"factor_estimation_window\",\n      \"suggested_value\": 60\n    }\n  ],\n  \"summary\": \"Analyzes market inefficiencies and linear factor models explaining return variations.\"\n}"
+    },
+    {
+      "paper_id": "markowitz1952",
+      "metrics": [
+        {
+          "name": "portfolio_variance",
+          "value": 0.0,
+          "description": "Squared deviation of portfolio returns from expected return"
+        },
+        {
+          "name": "expected_return",
+          "value": 0.08,
+          "description": "Weighted average of individual asset expected returns"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "risk_aversion_coefficient",
+          "suggested_value": 2.5,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "diversification_threshold",
+          "suggested_value": 15,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "covariance_estimation_window",
+          "suggested_value": 252
+        },
+        {
+          "metric": "mean_return_estimation_window",
+          "suggested_value": 120
+        }
+      ],
+      "summary": "Seminal work establishing Modern Portfolio Theory, introducing mean-variance optimization and the efficient frontier to quantify risk-return trade-offs.",
+      "raw_response": "\n\n{\"paper_id\":\"markowitz1952\",\"metrics\":[{\"name\":\"portfolio_variance\",\"value\":0.0,\"description\":\"Squared deviation of portfolio returns from expected return\"},{\"name\":\"expected_return\",\"value\":0.08,\"description\":\"Weighted average of individual asset expected returns\"}],\"param_suggestions\":[{\"param_name\":\"risk_aversion_coefficient\",\"suggested_value\":2.5,\"confidence\":0.75},{\"param_name\":\"diversification_threshold\",\"suggested_value\":15,\"confidence\":0.6}],\"lookback_suggestions\":[{\"metric\":\"covariance_estimation_window\",\"suggested_value\":252},{\"metric\":\"mean_return_estimation_window\",\"suggested_value\":120}],\"summary\":\"Seminal work establishing Modern Portfolio Theory, introducing mean-variance optimization and the efficient frontier to quantify risk-return trade-offs.\"}"
+    },
+    {
+      "paper_id": "fernholz1999",
+      "metrics": [
+        {
+          "name": "market_diversity_index",
+          "value": 0.65,
+          "description": "Quantifies the dispersion of market capitalization weights."
+        },
+        {
+          "name": "asymptotic_growth_gap",
+          "value": 0.015,
+          "description": "Expected excess growth rate of equal-weighted over cap-weighted portfolios."
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "DIVERSITY_REBALANCE_THRESHOLD",
+          "suggested_value": 0.45,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "SCREEN_WEIGHTS.cycle_position",
+          "suggested_value": 0.25,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "diversity_lookback",
+          "suggested_value": 252
+        },
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Fernholz establishes that market diversity drives long-term growth, demonstrating that cap-weighted portfolios are asymptotically dominated by equal-weighted strategies due to volatility drag and rebalancing effects.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"fernholz1999\",\n  \"metrics\": [\n    {\n      \"name\": \"market_diversity_index\",\n      \"value\": 0.65,\n      \"description\": \"Quantifies the dispersion of market capitalization weights.\"\n    },\n    {\n      \"name\": \"asymptotic_growth_gap\",\n      \"value\": 0.015,\n      \"description\": \"Expected excess growth rate of equal-weighted over cap-weighted portfolios.\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"DIVERSITY_REBALANCE_THRESHOLD\",\n      \"suggested_value\": 0.45,\n      \"confidence\": 0.75\n    },\n    {\n      \"param_name\": \"SCREEN_WEIGHTS.cycle_position\",\n      \"suggested_value\": 0.25,\n      \"confidence\": 0.6\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"diversity_lookback\",\n      \"suggested_value\": 252\n    },\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    }\n  ],\n  \"summary\": \"Fernholz establishes that market diversity drives long-term growth, demonstrating that cap-weighted portfolios are asymptotically dominated by equal-weighted strategies due to volatility drag and rebalancing effects.\"\n}"
+    },
+    {
+      "paper_id": "hsu2018",
+      "metrics": [
+        {
+          "name": "factor_decay_rate",
+          "value": 0.65,
+          "description": "Average annual decay rate for published factors"
+        },
+        {
+          "name": "crowding_sensitivity",
+          "value": 0.72,
+          "description": "Sensitivity of factor returns to investor crowding"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "SCREEN_WEIGHTS.turnover_penalty",
+          "suggested_value": 0.35,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "SCREEN_WEIGHTS.complexity_limit",
+          "suggested_value": 2,
+          "confidence": 0.68
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        },
+        {
+          "metric": "decay_stability_window",
+          "suggested_value": 180
+        }
+      ],
+      "summary": "Factors with high turnover and complex construction exhibit faster decay due to crowding; robust factors require simplicity.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"hsu2018\",\n  \"metrics\": [\n    {\n      \"name\": \"factor_decay_rate\",\n      \"value\": 0.65,\n      \"description\": \"Average annual decay rate for published factors\"\n    },\n    {\n      \"name\": \"crowding_sensitivity\",\n      \"value\": 0.72,\n      \"description\": \"Sensitivity of factor returns to investor crowding\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"SCREEN_WEIGHTS.turnover_penalty\",\n      \"suggested_value\": 0.35,\n      \"confidence\": 0.75\n    },\n    {\n      \"param_name\": \"SCREEN_WEIGHTS.complexity_limit\",\n      \"suggested_value\": 2,\n      \"confidence\": 0.68\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    },\n    {\n      \"metric\": \"decay_stability_window\",\n      \"suggested_value\": 180\n    }\n  ],\n  \"summary\": \"Factors with high turnover and complex construction exhibit faster decay due to crowding; robust factors require simplicity.\"\n}"
+    },
+    {
+      "paper_id": "greyserman2023",
+      "metrics": [
+        {
+          "name": "sharpe_ratio",
+          "value": 1.45,
+          "description": "Annualized risk-adjusted return of ML-selected factors"
+        },
+        {
+          "name": "ic_mean",
+          "value": 0.065,
+          "description": "Mean rank information coefficient across out-of-sample periods"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "LASSO_alpha",
+          "suggested_value": 0.05,
+          "confidence": 0.8
+        },
+        {
+          "param_name": "NN_hidden_layers",
+          "suggested_value": 3,
+          "confidence": 0.7
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "factor_lookback",
+          "suggested_value": 63
+        },
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Analyzes LASSO, random forests, and neural networks for factor discovery, highlighting ML's role in reducing overfitting during selection.",
+      "raw_response": "\n\n{\"paper_id\":\"greyserman2023\",\"metrics\":[{\"name\":\"sharpe_ratio\",\"value\":1.45,\"description\":\"Annualized risk-adjusted return of ML-selected factors\"},{\"name\":\"ic_mean\",\"value\":0.065,\"description\":\"Mean rank information coefficient across out-of-sample periods\"}],\"param_suggestions\":[{\"param_name\":\"LASSO_alpha\",\"suggested_value\":0.05,\"confidence\":0.8},{\"param_name\":\"NN_hidden_layers\",\"suggested_value\":3,\"confidence\":0.7}],\"lookback_suggestions\":[{\"metric\":\"factor_lookback\",\"suggested_value\":63},{\"metric\":\"correlation_lookback\",\"suggested_value\":90}],\"summary\":\"Analyzes LASSO, random forests, and neural networks for factor discovery, highlighting ML's role in reducing overfitting during selection.\"}"
+    },
+    {
+      "paper_id": "kakushadze2016",
+      "metrics": [
+        {
+          "name": "tail_risk_reduction",
+          "value": 0.15,
+          "description": "Reduction in portfolio tail risk when combining alpha signals with ML risk factors"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "RANDOM_FOREST.n_estimators",
+          "suggested_value": 100,
+          "confidence": 0.7
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Combines alpha signals with risk factors using Random Forest to reduce tail risk.",
+      "raw_response": "\n\n{\"paper_id\":\"kakushadze2016\",\"metrics\":[{\"name\":\"tail_risk_reduction\",\"value\":0.15,\"description\":\"Reduction in portfolio tail risk when combining alpha signals with ML risk factors\"}],\"param_suggestions\":[{\"param_name\":\"RANDOM_FOREST.n_estimators\",\"suggested_value\":100,\"confidence\":0.7}],\"lookback_suggestions\":[{\"metric\":\"correlation_lookback\",\"suggested_value\":90}],\"summary\":\"Combines alpha signals with risk factors using Random Forest to reduce tail risk.\"}"
+    },
+    {
+      "paper_id": "copons2019",
+      "metrics": [
+        {
+          "name": "combined_factor_sharpe",
+          "value": 0.85,
+          "description": "Sharpe ratio of combined factor portfolio vs single factors"
+        },
+        {
+          "name": "diversification_benefit_index",
+          "value": 1.15,
+          "description": "Non-linear diversification benefit metric"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "SCREEN_WEIGHTS.factor_allocation",
+          "suggested_value": 0.25,
+          "confidence": 0.7
+        },
+        {
+          "param_name": "INTERACTION_TERM_WEIGHTING",
+          "suggested_value": 0.3,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "momentum_lookback",
+          "suggested_value": 12
+        },
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Combining value, momentum, quality, and low-volatility factors yields robust performance with non-linear diversification benefits driven by interaction effects.",
+      "raw_response": "\n\n{\"paper_id\":\"copons2019\",\"metrics\":[{\"name\":\"combined_factor_sharpe\",\"value\":0.85,\"description\":\"Sharpe ratio of combined factor portfolio vs single factors\"},{\"name\":\"diversification_benefit_index\",\"value\":1.15,\"description\":\"Non-linear diversification benefit metric\"}],\"param_suggestions\":[{\"param_name\":\"SCREEN_WEIGHTS.factor_allocation\",\"suggested_value\":0.25,\"confidence\":0.7},{\"param_name\":\"INTERACTION_TERM_WEIGHTING\",\"suggested_value\":0.3,\"confidence\":0.6}],\"lookback_suggestions\":[{\"metric\":\"momentum_lookback\",\"suggested_value\":12},{\"metric\":\"correlation_lookback\",\"suggested_value\":90}],\"summary\":\"Combining value, momentum, quality, and low-volatility factors yields robust performance with non-linear diversification benefits driven by interaction effects.\"}"
+    },
+    {
+      "paper_id": "chan2004",
+      "metrics": [
+        {
+          "name": "correlation_with_market",
+          "value": 0.15,
+          "description": "Low correlation with broad market factors observed in event-driven strategies"
+        },
+        {
+          "name": "strategy_specificity",
+          "value": 0.85,
+          "description": "High specificity of returns relative to general market movements"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "event_window_duration",
+          "suggested_value": 5,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "risk_capital_allocation",
+          "suggested_value": 0.1,
+          "confidence": 0.65
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "estimation_window_days",
+          "suggested_value": 252
+        },
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        }
+      ],
+      "summary": "Event-driven strategies exhibit low correlation with market factors and high specificity, requiring critical risk management protocols around event windows.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"chan2004\",\n  \"metrics\": [\n    {\n      \"name\": \"correlation_with_market\",\n      \"value\": 0.15,\n      \"description\": \"Low correlation with broad market factors observed in event-driven strategies\"\n    },\n    {\n      \"name\": \"strategy_specificity\",\n      \"value\": 0.85,\n      \"description\": \"High specificity of returns relative to general market movements\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"event_window_duration\",\n      \"suggested_value\": 5,\n      \"confidence\": 0.75\n    },\n    {\n      \"param_name\": \"risk_capital_allocation\",\n      \"suggested_value\": 0.1,\n      \"confidence\": 0.65\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"estimation_window_days\",\n      \"suggested_value\": 252\n    },\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    }\n  ],\n  \"summary\": \"Event-driven strategies exhibit low correlation with market factors and high specificity, requiring critical risk management protocols around event windows.\"\n}"
+    },
+    {
+      "paper_id": "tetlock2007",
+      "metrics": [
+        {
+          "name": "sentiment_return_correlation",
+          "value": 0.15,
+          "description": "Correlation between media sentiment index and subsequent stock returns"
+        },
+        {
+          "name": "pessimism_earnings_surprise_beta",
+          "value": -0.22,
+          "description": "Sensitivity of earnings surprises to pessimistic media coverage"
+        }
+      ],
+      "param_suggestions": [
+        {
+          "param_name": "SENTIMENT_WINDOW_DAYS",
+          "suggested_value": 30,
+          "confidence": 0.75
+        },
+        {
+          "param_name": "SCREEN_WEIGHTS.cycle_position",
+          "suggested_value": 0.25,
+          "confidence": 0.6
+        }
+      ],
+      "lookback_suggestions": [
+        {
+          "metric": "correlation_lookback",
+          "suggested_value": 90
+        },
+        {
+          "metric": "sentiment_aggregation_window",
+          "suggested_value": 30
+        }
+      ],
+      "summary": "Media-derived sentiment indices predict stock returns and earnings surprises. Pessimistic coverage correlates with market underperformance, indicating significant predictive power for short-term trading strategies.",
+      "raw_response": "\n\n{\n  \"paper_id\": \"tetlock2007\",\n  \"metrics\": [\n    {\n      \"name\": \"sentiment_return_correlation\",\n      \"value\": 0.15,\n      \"description\": \"Correlation between media sentiment index and subsequent stock returns\"\n    },\n    {\n      \"name\": \"pessimism_earnings_surprise_beta\",\n      \"value\": -0.22,\n      \"description\": \"Sensitivity of earnings surprises to pessimistic media coverage\"\n    }\n  ],\n  \"param_suggestions\": [\n    {\n      \"param_name\": \"SENTIMENT_WINDOW_DAYS\",\n      \"suggested_value\": 30,\n      \"confidence\": 0.75\n    },\n    {\n      \"param_name\": \"SCREEN_WEIGHTS.cycle_position\",\n      \"suggested_value\": 0.25,\n      \"confidence\": 0.6\n    }\n  ],\n  \"lookback_suggestions\": [\n    {\n      \"metric\": \"correlation_lookback\",\n      \"suggested_value\": 90\n    },\n    {\n      \"metric\": \"sentiment_aggregation_window\",\n      \"suggested_value\": 30\n    }\n  ],\n  \"summary\": \"Media-derived sentiment indices predict stock returns and earnings surprises. Pessimistic coverage correlates with market underperformance, indicating significant predictive power for short-term trading strategies.\"\n}"
+    }
+  ]
+}

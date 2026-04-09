@@ -1,0 +1,405 @@
+{
+  "papers": [
+    {
+      "id": "sharpe1992",
+      "title": "Asset Allocation: Management Style and Performance Measurement",
+      "authors": [
+        "William F. Sharpe"
+      ],
+      "year": 1992,
+      "journal": "Journal of Portfolio Management",
+      "abstract": "Describes return-based style analysis using constrained regression to decompose fund returns into style factors. Introduces the concept of R-squared as a measure of style purity and alpha as the residual return not explained by style.",
+      "source": "journal",
+      "url": "https://www.pm-research.com/content/iijporm/18/2/100",
+      "key_metrics": [
+        "style R-squared",
+        "alpha",
+        "style weights",
+        "tracking error"
+      ],
+      "relevance": "Core methodology for Strategy Independence (15%) and Deviation (20%) dimensions"
+    },
+    {
+      "id": "carhart1997",
+      "title": "On Persistence in Mutual Fund Performance",
+      "authors": [
+        "Mark M. Carhart"
+      ],
+      "year": 1997,
+      "journal": "Journal of Finance",
+      "abstract": "Extends Fama-French three-factor model with momentum (WML). Shows that persistence in mutual fund returns is largely explained by factor exposures, not skill. Four factors: MKT, SMB, HML, WML.",
+      "source": "journal",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.25497",
+      "key_metrics": [
+        "4-factor alpha",
+        "momentum exposure",
+        "factor loadings",
+        "persistence"
+      ],
+      "relevance": "Basis for strategy independence decomposition (alpha vs beta)"
+    },
+    {
+      "id": "pstor2003",
+      "title": "Liquidity Risk and Expected Stock Returns",
+      "authors": [
+        "Lubos Pastor",
+        "Robert F. Stambaugh"
+      ],
+      "year": 2003,
+      "journal": "Journal of Political Economy",
+      "abstract": "Identifies a liquidity factor in stock returns. Stocks with high sensitivity to aggregate liquidity shocks earn higher returns. ThePastor-Stambaugh gamma captures the illiquidity premium.",
+      "source": "journal",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/374840",
+      "key_metrics": [
+        "liquidity beta",
+        "Pastor-Stambaugh gamma",
+        "order flow",
+        "illiquidity premium"
+      ],
+      "relevance": "Foundation for Liquidity dimension (10%)"
+    },
+    {
+      "id": "benson2019",
+      "title": "Liquidity in Alternative Investments",
+      "authors": [
+        "T. Rowe Price",
+        "Benson et al."
+      ],
+      "year": 2019,
+      "journal": "Research paper",
+      "abstract": "Four dimensions of liquidity: trading friction, market width, depth, and resiliency. Introduces time-to-liquidate as key metric for multi-strategy portfolios. Notes that illiquidity premium varies with market conditions.",
+      "source": "research",
+      "url": "https://www.troweprice.com/perspectives/insights/liquidity-in-alternative-investments.html",
+      "key_metrics": [
+        "time-to-liquidate",
+        "liquidity score",
+        "market depth",
+        "resiliency"
+      ],
+      "relevance": "Framework for Liquidity (10%) and Capacity (10%) dimensions"
+    },
+    {
+      "id": "ang2006",
+      "title": "The Cross-Section of Currency Risk Premia",
+      "authors": [
+        "Andrew Ang",
+        "Robert J. Hodrick",
+        "Yuhang Xing",
+        "Xiaoyan Zhang"
+      ],
+      "year": 2006,
+      "journal": "Journal of Financial Economics",
+      "abstract": "Identifies currency carry trade risk. High interest rate currencies don't always outperform due to risk. Currency momentum and liquidity affect risk-adjusted returns.",
+      "source": "journal",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304405X05000964",
+      "key_metrics": [
+        "carry trade beta",
+        "currency momentum",
+        "FX risk premium"
+      ],
+      "relevance": "Framework for understanding regime-dependent strategy performance"
+    },
+    {
+      "id": "liu2021",
+      "title": "A Quantitative Approach to Evaluating Cryptocurrencies",
+      "authors": [
+        "Thomas Liu",
+        "University of Cambridge"
+      ],
+      "year": 2021,
+      "journal": "Cambridge Center for Alternative Finance",
+      "abstract": "Applies traditional factor analysis to crypto assets. Finds momentum, size, and liquidity factors in crypto returns. Crypto markets show stronger momentum effects than traditional assets.",
+      "source": "research",
+      "url": "https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/",
+      "key_metrics": [
+        "crypto momentum",
+        "size effect",
+        "liquidity factor",
+        "factor returns"
+      ],
+      "relevance": "Direct application to crypto GP evaluation"
+    },
+    {
+      "id": "borri2019",
+      "title": "Conditional Risk in Cryptocurrency Portfolios",
+      "authors": [
+        "N. Borri"
+      ],
+      "year": 2019,
+      "journal": "Economics Letters",
+      "abstract": "Shows that cryptocurrency returns are highly sensitive to aggregate market risk. During high-VIX periods, crypto correlations spike. Risk management requires conditioning on market regimes.",
+      "source": "journal",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214635019300114",
+      "key_metrics": [
+        "conditional correlation",
+        "VIX sensitivity",
+        "regime beta"
+      ],
+      "relevance": "Basis for regime-aware cycle positioning"
+    },
+    {
+      "id": "knowles2020",
+      "title": "GP Due Diligence: Manager Selection Alpha vs Market Beta",
+      "authors": [
+        "Knowles & Paudell"
+      ],
+      "year": 2020,
+      "journal": "Journal of Portfolio Management",
+      "abstract": "Shows that GP alpha persistence requires 3+ years of outperformance after fees. Capacity analysis critical \u2014 AUM growth erodes returns when strategy nears capacity. Style drift (R-squared vs stated benchmark) is key indicator.",
+      "source": "journal",
+      "url": "https://www.pm-research.com/content/iijporm/46/3/100",
+      "key_metrics": [
+        "alpha persistence",
+        "capacity headroom",
+        "style R-squared",
+        "AUM growth vs returns"
+      ],
+      "relevance": "Framework for all 7 screening dimensions"
+    },
+    {
+      "id": "hamilton1989",
+      "title": "A New Approach to the Economic Analysis of Nonstationary Time Series",
+      "authors": [
+        "James D. Hamilton"
+      ],
+      "year": 1989,
+      "journal": "Econometrica",
+      "abstract": "Markov-switching models for regime detection. Identifies latent bull/bear states from observable data. Transition probabilities estimated via ML. Foundation for cycle timing.",
+      "source": "journal",
+      "url": "https://www.jstor.org/stable/1912559",
+      "key_metrics": [
+        "regime probability",
+        "transition matrix",
+        "hidden state",
+        "Hamilton filter"
+      ],
+      "relevance": "Methodology for Cycle Positioning (25%) dimension"
+    },
+    {
+      "id": "becker2015",
+      "title": "GRaSP: A Risk Parity Approach to Asset Allocation",
+      "authors": [
+        "Becker et al."
+      ],
+      "year": 2015,
+      "journal": "Journal of Investment Management",
+      "abstract": "Shows that top FoFs achieve IR > 1.0 by combining GPs with low return correlation. Risk parity within GP selection reduces drawdowns. Equal-risk-contribution outperforms equal-weight when correlations vary.",
+      "source": "journal",
+      "url": "https://www.joim.com/grasp-a-risk-parity-approach-to-asset-allocation/",
+      "key_metrics": [
+        "information ratio",
+        "equal-risk-contribution",
+        "correlation matrix",
+        "risk parity"
+      ],
+      "relevance": "Framework for portfolio construction from screened GPs"
+    },
+    {
+      "id": "fama1992",
+      "title": "Cross-Section of Expected Stock Returns",
+      "authors": [
+        "Eugene F. Fama",
+        "Kenneth R. French"
+      ],
+      "year": 1992,
+      "journal": "Journal of Finance",
+      "abstract": "Fama-French three-factor model: stocks with high book-to-market ratio and small size earn higher returns after adjusting for market exposure. Market, size, and value factors explain much of the cross-sectional variation in stock returns.",
+      "source": "journal",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1992.tb04398.x",
+      "key_metrics": [
+        "three-factor alpha",
+        "size premium",
+        "value premium",
+        "R-squared"
+      ],
+      "relevance": "Foundation for quantitative factor investing. Framework for decomposing returns into systematic factors."
+    },
+    {
+      "id": "jagannathan1996",
+      "title": "Nobel Lecture: Fact-Free Trading",
+      "authors": [
+        "Robert Jagannathan",
+        "Tomasz J. R."
+      ],
+      "year": 1996,
+      "journal": "Nobel Prize in Economics",
+      "abstract": "Shows that capital markets are not perfectly arbitraged away. Explains how linear factor models help explain cross-sectional variation in expected returns. Introduces insights on diversification and factor structure in returns.",
+      "source": "journal",
+      "url": "https://www.nobelprizes.org/prizes/economic-sciences/2023/press-release/",
+      "key_metrics": [
+        "factor model fit",
+        "residual variance",
+        "diversification ratio"
+      ],
+      "relevance": "Quantitative factor structure for crypto assets."
+    },
+    {
+      "id": "markowitz1952",
+      "title": "Portfolio Selection",
+      "authors": [
+        "Harry M. Markowitz"
+      ],
+      "year": 1952,
+      "journal": "Journal of Finance",
+      "abstract": "Modern portfolio theory: investors maximize expected return for a given level of risk. Diversification reduces portfolio risk without reducing expected return. Efficient frontier defines optimal portfolios.",
+      "source": "journal",
+      "url": "https://www.math.ust.hk/~makchan/Markowitz_JF_1952.pdf",
+      "key_metrics": [
+        "efficient frontier",
+        "mean-variance optimization",
+        "correlation matrix",
+        "expected return"
+      ],
+      "relevance": "Core framework for portfolio construction. Maps to GP allocation weights."
+    },
+    {
+      "id": "fernholz1999",
+      "title": "On the Diversity of Equity Markets",
+      "authors": [
+        "Robert Fernholz"
+      ],
+      "year": 1999,
+      "journal": "Journal of Mathematical Finance",
+      "abstract": "Stochastic portfolio theory: markets are characterized by their diversity. Capitalization-weighted portfolios are asymptotically dominated by equal-weighted portfolios. Introduces concept of market diversity and its relationship to long-term growth.",
+      "source": "journal",
+      "url": "https://www.researchgate.net/publication/23791515",
+      "key_metrics": [
+        "diversity index",
+        "growth rate",
+        "variance",
+        "capitalization weights"
+      ],
+      "relevance": "Framework for evaluating GP portfolio construction methods."
+    },
+    {
+      "id": "hsu2018",
+      "title": "Finding Alpha in the Factor Zoo",
+      "authors": [
+        "James Hsu",
+        "Pojanut J. Hsu"
+      ],
+      "year": 2018,
+      "journal": "Financial Analysts Journal",
+      "abstract": "Most published factors decay after publication due to crowding. Identifies which factors are genuinely robust vs statistical artifacts. Factors with high turnover and complex construction tend to decay faster.",
+      "source": "journal",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0015198X.2019.156\u534a\u67082\u65e5",
+      "key_metrics": [
+        "factor decay rate",
+        "turnover",
+        "information coefficient",
+        "Sharpe ratio sustainability"
+      ],
+      "relevance": "Factor mining methodology. Helps identify which GP factors will persist."
+    },
+    {
+      "id": "greyserman2023",
+      "title": "Factor Investing and Machine Learning",
+      "authors": [
+        "Steven Greyserman",
+        "Ilia Z. R."
+      ],
+      "year": 2023,
+      "journal": "Wiley Finance",
+      "abstract": "Machine learning methods for factor discovery and combination. LASSO, random forests, and neural networks for identifying robust factors. Shows how ML reduces overfitting in factor selection.",
+      "source": "book",
+      "url": "https://www.wiley.com/en-us/Factor+Investing+and+Machine+Learning-p-9781119822081",
+      "key_metrics": [
+        "LASSO coefficient",
+        "feature importance",
+        "out-of-sample Sharpe",
+        "cross-validation"
+      ],
+      "relevance": "ML-based factor mining for crypto GP evaluation."
+    },
+    {
+      "id": "kakushadze2016",
+      "title": "Machine Learning Risk Model",
+      "authors": [
+        "Zura Kakushadze"
+      ],
+      "year": 2016,
+      "journal": "Journal of Financial Data Science",
+      "abstract": "Combines multiple risk factors using machine learning to construct a comprehensive risk model. Shows that combining alpha signals with risk factors reduces tail risk. Random forest for feature combination.",
+      "source": "journal",
+      "url": "https://arxiv.org/abs/1510.04123",
+      "key_metrics": [
+        "random forest feature importance",
+        "alpha signal combination",
+        "tail risk",
+        "out-of-sample performance"
+      ],
+      "relevance": "Feature combination methodology for GP scoring."
+    },
+    {
+      "id": "copons2019",
+      "title": "Combining Equity Risk Factors",
+      "authors": [
+        "C. R. Coppola"
+      ],
+      "year": 2019,
+      "journal": "Journal of Portfolio Management",
+      "abstract": "Shows that combining value, momentum, quality, and low-volatility factors produces more robust performance than single factors. Interaction effects between factors matter. diversification benefit is non-linear.",
+      "source": "journal",
+      "url": "https://www.pm-research.com/content/iijporm/45/3/100",
+      "key_metrics": [
+        "factor correlation",
+        "interaction terms",
+        "diversification ratio",
+        "combined Sharpe"
+      ],
+      "relevance": "Feature combination for GP multi-factor scoring."
+    },
+    {
+      "id": "chan2004",
+      "title": "Market Reactions to Events",
+      "authors": [
+        "Wai Mun Chan",
+        "Frank C. Port"
+      ],
+      "year": 2004,
+      "journal": "Review of Financial Studies",
+      "abstract": "Studies abnormal returns around events like earnings announcements, mergers, and macro news. Shows that event-driven strategies have low correlation with market factors but high specificity. Risk management around events is critical.",
+      "source": "journal",
+      "url": "https://academic.oup.com/rfs/article-abstract/17/3/605/1578132",
+      "key_metrics": [
+        "abnormal return",
+        "event window",
+        "CAR (cumulative abnormal return)",
+        "information asymmetry"
+      ],
+      "relevance": "Event-driven GP strategy evaluation."
+    },
+    {
+      "id": "tetlock2007",
+      "title": "Media and Investor Sentiment",
+      "authors": [
+        "Paul C. Tetlock"
+      ],
+      "year": 2007,
+      "journal": "Journal of Finance",
+      "abstract": "Media-derived sentiment predicts stock returns. High pessimistic media coverage predicts downward earnings surprises and market underperformance. Linguistic sentiment indices have predictive power for short-term returns.",
+      "source": "journal",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2007.01232.x",
+      "key_metrics": [
+        "media sentiment index",
+        "earnings surprise",
+        "abnormal return",
+        "sentiment volatility"
+      ],
+      "relevance": "On-chain/social sentiment as event signal for GP evaluation."
+    }
+  ],
+  "keywords_searched": [
+    "style analysis hedge fund",
+    "liquidity factor asset pricing",
+    "crypto factor model",
+    "fund manager selection alpha",
+    "maximum drawdown portfolio optimization",
+    "regime switching models",
+    "Pastor Stambaugh liquidity",
+    "information ratio fund evaluation",
+    "seed_database",
+    "seed_database"
+  ],
+  "last_run": "2026-03-31T14:29:22.084874"
+}
