@@ -497,6 +497,13 @@ def run_screen(history: GPHierarchy, generate_signals: bool = True) -> dict:
 t_start = time.time()
 
 # Load data
+# Fix pickle class lookup: pickle from prepare.py (run as __main__) stores
+# __main__.CISPillarScores, so we need to make it available there for unpickling
+import __main__
+__main__.CISPillarScores = CISPillarScores
+__main__.GPDataPoint = GPDataPoint
+__main__.GPHierarchy = GPHierarchy
+
 print("Loading GP history data...")
 if not os.path.exists(GP_HISTORY_PATH):
     print(f"ERROR: GP_HISTORY not found at {GP_HISTORY_PATH}")
